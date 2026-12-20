@@ -3,7 +3,6 @@
 \<p align="center">
 &#x20; \<img src="[https://capsule-render.vercel.app/api?type=rect&color=0:10172A,50:312E81,100:0891B2&height=220&section=header&text=Customer%20Churn%20Prediction&fontSize=38&fontColor=FFFFFF&fontAlignY=42&desc=Machine%20Learning%20%7C%20Customer%20Analytics%20%7C%20Predictive%20Modeling&descSize=14&descAlignY=62](https://capsule-render.vercel.app/api?type=rect\&color=0:10172A,50:312E81,100:0891B2\&height=220\&section=header\&text=Customer%20Churn%20Prediction\&fontSize=38\&fontColor=FFFFFF\&fontAlignY=42\&desc=Machine%20Learning%20%7C%20Customer%20Analytics%20%7C%20Predictive%20Modeling\&descSize=14\&descAlignY=62)" width="100%" />
 \</p>
-
 \<p align="center">
 &#x20; \<img src="[https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white](https://img.shields.io/badge/Python-3776AB?style=for-the-badge\&logo=python\&logoColor=white)" />
 &#x20; \<img src="[https://img.shields.io/badge/Machine%20Learning-8B5CF6?style=for-the-badge](https://img.shields.io/badge/Machine%20Learning-8B5CF6?style=for-the-badge)" />
